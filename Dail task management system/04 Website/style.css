@@ -1,0 +1,32 @@
+body {
+  font-family: Verdana;
+  margin: 30px;
+  background-color: #fffbe6;
+}
+h1 {
+  color: green;
+}
+input, select {
+  padding: 4px;
+}
+input#task {
+  width: 260px;
+}
+button {
+  padding: 5px 12px;
+}
+li {
+  margin-bottom: 8px;
+}
+.finished {
+  text-decoration: line-through;
+  color: gray;
+}
+#msg {
+  color: red;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+  background-color: white;
+}

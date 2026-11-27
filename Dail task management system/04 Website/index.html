@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My To-Do List</h1>
+  <hr>
+
+  <h3>New Task</h3>
+  <p>Task: <input type="text" id="task" placeholder="What do you want to do?"></p>
+  <p>Category:
+    <select id="category">
+      <option>Study</option>
+      <option>Home</option>
+      <option>Personal</option>
+    </select>
+  </p>
+  <p>Due Date: <input type="date" id="date"></p>
+  <button onclick="saveTask()">Save Task</button>
+  <p id="msg"></p>
+
+  <h3>Counts</h3>
+  <table border="1" cellpadding="6">
+    <tr><th>All</th><th>Done</th><th>Left</th></tr>
+    <tr><td id="total">0</td><td id="done">0</td><td id="left">0</td></tr>
+  </table>
+
+  <h3>Task List</h3>
+  <ol id="list"></ol>
+
+  <script src="script.js"></script>
+</body>
+</html>
