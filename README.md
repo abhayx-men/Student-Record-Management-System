@@ -1,5 +1,5 @@
 # Daily Task Management System
-Course: CSD0111 Project Studio-I
+Course: CSD0111 â€“ Project Studio-I
 
 A beginner-friendly task website with a clean, simple design. Users can add tasks, choose priority, mark tasks completed or undo completion, delete tasks and view task counts.
 
@@ -25,13 +25,13 @@ The **Student Record Management System** is an integrated mini project combining
 ---
 
 ## Instructions to Run
-1. Download:** Click the green **Code** button on this repository and select **Download ZIP**, then extract the folder on your computer.
-2. Run the Web Application:** Open the `04_Website` folder and double-click `index.html` to launch it in Google Chrome or any modern web browser.
+1. Download: Click the green **Code** button on this repository and select **Download ZIP**, then extract the folder on your computer.
+2. Run the Web Application: Open the `04_Website` folder and double-click `index.html` to launch it in Google Chrome or any modern web browser.
 3. Explore MS Office Deliverables:
    - Open the `.docx` / `.pdf` file in `01_Word_Documentation` for the full project report.
    - Open the `.xlsx` file in `02_Excel_Workbook` using Microsoft Excel to view datasets, formulas, and charts.
    - Open the `.pptx` file in `03_PowerPoint_Presentation` using Microsoft PowerPoint to view the presentation slides.
 
-Student Name:Abhay Yadav
-Roll Number:BETN1CS26104
+Student Name:Abhay Yadav.
+Roll Number:BETN1CS26104.
 SECTION: B
