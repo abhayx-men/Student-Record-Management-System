@@ -1,5 +1,5 @@
 # Daily Task Management System
-Course: CSD0111 â€“ Project Studio-I
+Course: CSD0111 Project Studio-I
 
 A beginner-friendly task website with a clean, simple design. Users can add tasks, choose priority, mark tasks completed or undo completion, delete tasks and view task counts.
 
