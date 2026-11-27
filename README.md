@@ -1,14 +1,14 @@
 # Daily Task Management System
-Course: CSD0111 â€“ Project Studio-I
+Course: CSD0111 Project Studio-I
 
 A beginner-friendly task website with a clean, simple design. Users can add tasks, choose priority, mark tasks completed or undo completion, delete tasks and view task counts.
 
 Folders:
-- 01_Word_Documentation â€“ Project report
-- 02_Excel_Workbook â€“ 25 sample records, formulas and two charts
-- 03_PowerPoint â€“ 10-slide professional presentation
-- 04_Website â€“ HTML, CSS and JavaScript
-- 05_Screenshots â€“ Sample interface images
+- 01_Word_Documentation Project report
+- 02_Excel_Workbook 25 sample records, formulas and two charts
+- 03_PowerPoint 10-slide professional presentation
+- 04_Website HTML, CSS and JavaScript
+- 05_Screenshots Sample interface images
 
 To run: open 04_Website and double-click index.html.
 
